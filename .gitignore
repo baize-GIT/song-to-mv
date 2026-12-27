@@ -1,0 +1,24 @@
+# Local MV projects and renders
+/art/
+/edit/
+/preview/
+/final/
+/renders/
+*.mp4
+*.mov
+*.wav
+*.flac
+*.mp3
+*.m4a
+
+# Local settings, credentials and Python caches
+ffmpeg-bin.local
+.env
+.env.*
+*.key
+*.pem
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

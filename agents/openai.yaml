@@ -1,0 +1,4 @@
+interface:
+  display_name: "歌曲动画 MV 制作"
+  short_description: "按歌曲节奏设计原创角色和逐帧分镜，制作可灵样片或接手精剪完成片头片尾"
+  default_prompt: "用 $song-to-mv 为这段录音设计原创动画 MV，先给我角色参考图和带帧号的分镜表。"
